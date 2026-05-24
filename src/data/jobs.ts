@@ -101,6 +101,87 @@ export const jobs: Job[] = [
       "We are looking for a skilled data analyst to analyze and interpret complex data sets. You will be responsible for developing data-driven solutions to help our business make informed decisions.",
     salary: "#120,000 - #180,000",
   },
+
+   {
+    id: 12,
+    title: "Frontend Developer",
+    company: "Tech Corp",
+    location: "Remote",
+    salary: "₦400,000",
+    description: "Build and maintain user interfaces using React."
+  },
+  {
+    id: 13,
+    title: "Backend Engineer",
+    company: "Dev Solutions",
+    location: "Enugu",
+    salary: "₦300,000",
+    description: "Develop scalable backend APIs with Node.js."
+  },
+  {
+    id: 14,
+    title: "UI/UX Designer",
+    company: "Creative Minds",
+    location: "Lagos",
+    salary: "₦350,000",
+    description: "Design modern and user-friendly interfaces."
+  },
+  {
+    id: 15,
+    title: "Mobile App Developer",
+    company: "Appify",
+    location: "Abuja",
+    salary: "₦450,000",
+    description: "Build Android and iOS applications."
+  },
+  {
+    id: 16,
+    title: "Data Analyst",
+    company: "Insight Tech",
+    location: "Remote",
+    salary: "₦280,000",
+    description: "Analyze and visualize business data."
+  },
+  {
+    id: 17,
+    title: "Cybersecurity Analyst",
+    company: "SecureNet",
+    location: "Port Harcourt",
+    salary: "₦500,000",
+    description: "Protect systems from cyber threats."
+  },
+  {
+    id: 18,
+    title: "Cloud Engineer",
+    company: "Sky Cloud",
+    location: "Remote",
+    salary: "₦600,000",
+    description: "Manage cloud infrastructure and deployments."
+  },
+  {
+    id: 19,
+    title: "DevOps Engineer",
+    company: "FastDeploy",
+    location: "Kano",
+    salary: "₦550,000",
+    description: "Automate software deployment pipelines."
+  },
+  {
+    id: 20,
+    title: "Product Manager",
+    company: "NextGen",
+    location: "Ibadan",
+    salary: "₦700,000",
+    description: "Coordinate product development processes."
+  },
+  {
+    id: 21,
+    title: "Software Tester",
+    company: "QualitySoft",
+    location: "Remote",
+    salary: "₦250,000",
+    description: "Test software applications for bugs and issues."
+  }
 ];
 
 
